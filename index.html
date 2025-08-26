@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menos é Mais</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Botões de acessibilidade -->
+    <div class="text-end p-3">
+        <button class="btn btn-outline-dark btn-sm me-2" onclick="alterarFonte(1)" aria-label="Aumentar fonte">A+</button>
+        <button class="btn btn-outline-dark btn-sm" onclick="alterarFonte(-1)" aria-label="Diminuir fonte">A-</button>
+    </div>
+
+    <!-- Header / Banner -->
+    <header class="p-5 text-center header-banner">
+        <h1 class="display-4 text-white fw-bold">Bem-vindo ao universo da Menos é Mais</h1>
+        <img src="Menos é mais logo.jpeg" class="img-fluid banner-img mt-3" alt="Banner da banda Menos é Mais">
+    </header>
+
+    <main class="container my-5">
+        <!-- Sobre a banda -->
+        <section id="sobre" class="my-5">
+            <h2 class="text-center mb-4">Sobre a Banda</h2>
+            <p class="text-center p-3 sobre-texto">Menos é Mais é uma banda de pagode que mistura alegria e ritmo contagiante. Com músicas que falam de amor, amizade e festa, eles conquistaram fãs de todas as idades, mantendo a essência do samba e do pagode contemporâneo.</p>
+        </section>
+
+        <!-- Discografia / Galeria -->
+        <section id="discografia" class="my-5">
+            <h2 class="text-center mb-4">Discografia</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-3">
+                    <img src="album1.jpeg" class="img-fluid rounded-3 galeria-img" alt=>
+                </div>
+                <div class="col-md-3">
+                    <img src="album2.jpeg" class="img-fluid rounded-3 galeria-img" alt=>
+                </div>
+                <div class="col-md-3">
+                    <img src="album4.jpeg" class="img-fluid rounded-3 galeria-img" alt=>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curiosidades -->
+        <section id="curiosidades" class="my-5">
+            <h2 class="text-center mb-4">Curiosidades</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card curiosidade-card p-3">
+                        <h5>Origem</h5>
+                        <p>A banda nasceu em 2015 em São Paulo, começando com apresentações em festas e bares.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card curiosidade-card p-3">
+                        <h5>Música mais famosa</h5>
+                        <p>O hit "Alegria no Samba" alcançou milhões de streams e foi trilha sonora de festas pelo Brasil.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 footer-pagode">
+        <p>Siga a banda nas redes sociais!</p>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-youtube"></i>
+        <p class="mt-2">Projeto fictício sem fins comerciais.</p>
+    </footer>
+
+    <!-- JS acessibilidade -->
+    <script src="script.js"></script>
+</body>
+</html>
